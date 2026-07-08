@@ -1,0 +1,3 @@
+/home/keke/Absolute dogshit coding projects/C++ Pong/build/CMakeFiles/pong.dir
+/home/keke/Absolute dogshit coding projects/C++ Pong/build/CMakeFiles/edit_cache.dir
+/home/keke/Absolute dogshit coding projects/C++ Pong/build/CMakeFiles/rebuild_cache.dir
